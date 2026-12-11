@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <!-- Website > Configuration > Settings: link to the settings page -->
+    <record id="res_config_settings_view_form_aioa" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.aioa</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="website.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//div[@id='website_info_settings']" position="after">
+                <h2 groups="base.group_system">Accessibility</h2>
+                <div class="row mt16 o_settings_container" id="aioa_settings_block" groups="base.group_system">
+                    <div class="col-12 col-lg-6 o_setting_box" id="aioa_settings">
+                        <div class="o_setting_right_pane">
+                            <span class="o_form_label">All in One Accessibility</span>
+                            <div class="text-muted">
+                                Website accessibility widget for improving WCAG 2.0, 2.1, 2.2 and ADA, EAA compliance: widget color, size, position, icon, paid features and accessibility score.
+                            </div>
+                            <div class="mt8">
+                                <button type="action"
+                                        name="%(odoo_allinoneaccessibility.action_aioa_settings)d"
+                                        string="Configure Widget"
+                                        class="btn-link"
+                                        icon="fa-arrow-right"/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>

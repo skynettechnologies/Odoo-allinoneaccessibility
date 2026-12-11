@@ -1,239 +1,276 @@
-# All in One Accessibility® 
+# All in One Accessibility® – Free ADA Accessibility Widget for Odoo
 
-## **Free WCAG, ADA, EAA accessibility module for Odoo websites!**
+This [free Odoo accessibility module](https://www.skynettechnologies.com/odoo-accessibility-app) makes your website more usable for people with visual, auditory, motor, or cognitive disabilities. It supports assistive technologies and helps align with WCAG 2.1, 2.2, ADA, EAA, Section 508, France RGAA, California Unruh, European EAA EN 301 549, UK Equality Act, Spain UNE 139803:2012, Australian DDA, Israeli Standard 5568, UAE Disability Act (Federal Law No. 29 of 2006), Saudi Web Accessibility Standards, Qatar National e-Accessibility Policy, Ontario AODA, Canada ACA, German BITV, Brazilian Inclusion Law (LBI 13.146/2015), JIS X 8341 (Japan), Italian Stanca Act, Indian RPwD Act, Switzerland DDA, and other [accessibility standards](https://www.skynettechnologies.com/accessibility-standards).
 
-This [Free Odoo accessibility module](https://www.skynettechnologies.com/odoo-ada-widget) - adds an accessible experience for users with visual, auditory, motor, or cognitive disabilities. It supports assistive technologies, offers customizable updates, and enhances overall usability according to WCAG 2.1, 2.2, ADA, EAA, Section 508, France RGAA, California Unruh, European EAA EN 301 549, UK Equality Act, Spain UNE 139803:2012, Australian DDA, Israeli Standard 5568, Ontario AODA, Canada ACA, German BITV, Brazilian Inclusion Law (LBI 13.146/2015), JIS X 8341 (Japan), Italian Stanca Act, Indian RPwD Act, Switzerland DDA and other [accessibility standards](https://www.skynettechnologies.com/accessibility-standards).
+This lightweight [free ADA accessibility widget](https://www.skynettechnologies.com/free-website-accessibility-widget) quickly adds essential accessibility features that support inclusive browsing and compliance efforts.
 
-This [free accessibility widget](https://www.skynettechnologies.com/free-website-accessibility-widget) quickly adds essential accessibility features through a lightweight, easy to install solution that supports inclusive browsing and compliance efforts.
+## Highlights
 
-**Core Features - What you get with free accessibility Odoo widget?**
+- **Free forever:** Essential accessibility features at no cost.
+- **Quick setup:** Installs in minutes with a lightweight script.
+- **Multilingual:** 190+ languages with automatic language detection.
+- **Customizable:** Match the widget's colors, size, icon, and position to your site's mobile and desktop designs.
+- **Free support:** Our support team helps with installation and any queries.
+- **Easy upgrade:** Upgrade to advanced accessibility anytime and get 100+ features, including screen reader, talk & type, and voice navigation. Try them with a [10-day free trial](https://ada.skynettechnologies.us/trial-subscription).
+
+## What You Get with the Free Widget
 
 - Auto-detect language
-- Supports 190+ multi-languages.
+- 190+ languages
 - Skip to Navigation / Content / Footer
-- Content Adjustment Options
-- Visual & Color Adjustments
-- Dynamic free Odoo accessibility module customization including colors, size, icon, and position
+- Content adjustment options
+- Visual & color adjustments
 - Reading mask
+- Widget customization (colors, size, icon, and position)
 - Accessibility statement
 
-Explore the [free accessibility widget features guide](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf).
+Explore the [**free accessibility widget features guide**](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf).
 
-**This free accessibility Odoo module is a great fit for:**
+## Who Is the Free Widget For?
 
-- Businesses, developers, agencies, content teams, ecommerce brands, educational institutions, and public-facing organizations using Odoo who want to improve WCAG accessibility, usability, and user experience quickly without complex development.
+Businesses, developers, agencies, content teams, ecommerce brands, educational institutions, and public-facing organizations using Odoo who want to improve WCAG accessibility, usability, and user experience quickly without complex development.
 
-**Why select free Odoo WCAG accessibility module - All in One Accessibility?**
+## Why Choose This Free Widget?
 
-- Supports alignment with global accessibility standards
-- Improves usability for users with visual, cognitive, and motor impairments.
-- Integrates smoothly with most Odoo website setups.
-- Supports 190 plus multi languages and multi-website for global accessibility reach.
-- Available at no cost for core accessibility features.
+- Aligns with global accessibility standards.
+- Improves usability for people with visual, cognitive, and motor impairments.
+- Integrates smoothly with most Odoo themes and templates.
+- Supports multisite setups for global reach.
+- Free support from our team for installation and queries.
+- Core features at no cost.
 
-### **Version Compatibility**
+## Free vs Paid
 
-| Requirement    | Supported Versions                     |
-|----------------|----------------------------------------|
-| Odoo           | 20.0 (Community & Enterprise)          |
-| Python         | 3.12 or newer (Odoo 20 requirement)    |
-| Module Version | 1.9.1                                  |
+See the full [free widget vs paid app comparison](https://www.skynettechnologies.com/installation-guide/free-vs-paid-accessibility-widget-comparison-video).
 
-> **Note:** This module depends on Odoo's `base`, `base_setup`, `web`, `website`, and
-> `base_automation` apps. The `website` app must be installed for the widget to render
-> on your public-facing pages. Missing dependencies are installed automatically when you
-> install the module.
+## Security and Privacy
 
-### **SECURITY & PRIVACY NOTES**
+- This free accessibility module follows several data and application security practices, including ISO 9001:2015 & ISO 27001:2022, GDPR, CCPA, COPPA, HIPAA, and SOC 2 Type II.
+- Skynet Technologies USA LLC is an organizational member of IAAP and W3C.
+- No personal data is intentionally stored by the module itself.
+- Site owners are responsible for reviewing their own compliance requirements.
 
-- This Free Accessibility Odoo module follows several data and application security practices, including ISO 9001:2015 & ISO 27001:2013, GDPR, CCPA, COPPA, HIPAA, and SOC 2 Type II.
-- Skynet Technologies USA LLC is an organizational member of IAAP and of W3C.
-- No personal data is intentionally stored by the module itself. Site owners are responsible for reviewing their own compliance requirements.
+## Limitations
 
-### **LIMITATIONS**
+- Some advanced features require a commercial subscription and Paid Add-ons.
+- The module improves accessibility and usability but is not a full replacement for manual WCAG remediation.
 
-- Some advanced features require a commercial subscription.
+For more details, visit [**Odoo accessibility module**](https://www.skynettechnologies.com/odoo-accessibility-app).
 
-For more details, visit [**Odoo accessibility module**](https://www.skynettechnologies.com/odoo-ada-widget)**.**
+## FAQs
 
----
-
-## **FAQS**
-
-**Is this AI accessibility extension compatible with Odoo multi-website?**
-
-Yes.
-
-**Does this free Odoo accessibility module support multilingual Odoo sites?**
+**Does this free accessibility module support multilingual Odoo sites?**
 
 Yes. It supports 190+ languages.
 
-**How can I upgrade from free to Paid Odoo accessibility widget for upgrading accessibility features?**
+**Which languages do the screen reader, virtual keyboard, and other advanced features support?**
 
-Upgrade to Paid subscription with **90 plus advanced features** and take website's accessibility to the next level. Checkout the steps for upgrading [free to paid Odoo accessibility widget](https://www.skynettechnologies.com/blog/upgrade-from-all-in-one-accessibility-free-widget-to-premium-version)**.**
+The widget interface supports 190+ languages. In the paid app, Screen Reader supports 100+, Voice Navigation 50+, Talk & Type 50+, Virtual Keyboard 40+, Dictionary Search 20+, and Live Site Translation 160+. [See language support details](https://www.skynettechnologies.com/all-in-one-accessibility/languages).
 
-**What additional features are available in the paid version of Odoo WCAG ADA EAA plugin?**
+**How can I upgrade from the free widget to the paid app?**
 
-The paid version of Odoo accessibility widget includes following features like screen reader, voice navigation, talk & type, virtual keyboard, accessibility profiles tailored for different users with disabilities group, Libras (Brazilian sign language), dictionary search, multi-language support (190+ languages), and many more. Pricing starts from \$25 / month. Explore more information about [accessibility widget](https://www.skynettechnologies.com/all-in-one-accessibility) and buy now.
+Upgrade to a paid subscription with 100+ advanced features. Check out the [upgrade steps](https://www.skynettechnologies.com/blog/upgrade-from-all-in-one-accessibility-free-widget-to-premium-version).
 
-### **Supported Languages (190+ Languages)**
+**What additional features are available in the paid version?**
+
+The paid app includes a screen reader, voice navigation, talk & type, virtual keyboard, dictionary search, 12 accessibility profiles tailored for different disability groups, Libras (Brazilian Sign Language), American Sign Language, automated compliance accessibility reports, AI-based remediation guidelines, and more. Explore the [paid accessibility app](https://www.skynettechnologies.com/all-in-one-accessibility) and buy now.
+
+**Can I try the paid app before buying?**
+
+Yes. The paid app comes with a [10-day free trial](https://ada.skynettechnologies.us/trial-subscription) that includes all features.
+
+**Which themes are supported?**
+
+Odoo's standard website themes and most custom themes, and many more.
+
+## Supported Languages (190+)
 
 English (USA), English (UK), English (Australian), English (Canadian), English (South Africa), Español, Español (Mexicano), Deutsch, عربى, Português, Português (Brazil), 日本語, Français, Italiano, Polski, Pусский, 中文, 中文 (Traditional), עִברִית, Magyar, Slovenčina, Suomenkieli, Türkçe, Ελληνικά, Latinus, Български, Català, Čeština, Dansk, Nederlands, हिंदी, Bahasa Indonesia, 한국인, Lietuvių, Bahasa Melayu, Norsk, Română, Slovenščina, Svenska, แบบไทย, Українська, Việt Nam, বাঙালি, සිංහල, አማርኛ, Hmoob, မြန်မာ, Eesti keel, latviešu, Cрпски, Hrvatski, ქართული, ʻŌlelo Hawaiʻi, Cymraeg, Cebuano, Samoa, Kreyòl ayisyen, Føroyskt, Crnogorski, Azerbaijani, Euskara, Tagalog, Galego, Norsk Bokmål, فارسی, ਪੰਜਾਬੀ, shqiptare, Hայերեն, অসমীয়া, Aymara, Bamanankan, беларускі, bosanski, Corsu, ދިވެހި, Esperanto, Eʋegbe, Frisian, guarani, ગુજરાતી, Hausa, íslenskur, Igbo, Gaeilge, basa jawa, ಕನ್ನಡ, қазақ, ខ្មែរ, Kinyarwanda, Kurdî, Кыргызча, ພາສາລາວ, Lingala, Luganda, lëtzebuergesch, македонски, Malagasy, മലയാളം, Malti, Maori, मराठी, Монгол, नेपाली, Sea, ଓଡିଆ, Afaan Oromoo, پښتو, Runasimi, संस्कृत, Gàidhlig na h-Alba, Sesotho, Shona, سنڌي, Soomaali, basa Sunda, kiswahili, тоҷикӣ, தமிழ், Татар, తెలుగు, ትግሪኛ, Tsonga, Türkmenler, Ride, اردو, ئۇيغۇر, o'zbek, isiXhosa, יידיש, Yoruba, Zulu, भोजपुरी, डोगरी, कोंकणी, Kurdî, Krio, मैथिली, Meiteilon, Mizo tawng, Sepedi, Ilocano, دری
 
----
+## Prerequisites
 
-## **Installation Steps**
+- Odoo 20.0 (Community & Enterprise). Builds for 16.0 – 19.0 are published separately.
+- Required Odoo apps: `web`, `website`
+- Hosting: Odoo on-premise, Odoo.sh and Odoo Online (the module contains no Python code)
 
-**Before you start:** you need Odoo 20.0, an administrator login, and the file `odoo_allinoneaccessibility_v20.zip`. Choose **one** of the three options below (do not mix them on the same database).
+- Tested and verified on Odoo 20.0
 
-### **Option 1 — Extract into your addons folder**
+## Installation
 
-1. Find your addons folder: open `odoo.conf` and look at the `addons_path` line.
-2. Extract the zip into that folder so this file exists: `<addons_path>/odoo_allinoneaccessibility/__manifest__.py`
-3. Restart the Odoo server (or the Odoo Windows service).
-4. Turn on Developer Mode: **Settings → General Settings → Developer Tools → Activate the developer mode**.
-5. Go to **Apps**, click **Update Apps List**, then confirm.
-6. Remove the **Apps** filter, search for **All in One Accessibility**, and click **Activate** (or **Install**).
+Choose the option that matches how your Odoo is hosted.
 
-> The folder must sit **directly** inside the addons path. If `__manifest__.py` is one level deeper, move the inner folder up.
+### Option A — Install from the Apps screen (easiest)
 
-### **Option 2 — Import the zip from the Apps screen (no server access needed)**
+1. Log in to Odoo as an administrator.
+2. Turn on **Developer Mode**: go to **Settings** and click **Activate the developer mode**.
+3. Open **Apps**, click **Import Module**, choose the module zip file, and click **Install**.
+4. Done. The **All in One Accessibility** app now appears in your home menu.
 
-1. Turn on Developer Mode: **Settings → General Settings → Developer Tools → Activate the developer mode**.
-2. Go to **Apps → Import Module**.
-3. Click **Module file (.zip)** and choose `odoo_allinoneaccessibility_v20.zip`.
-4. Click **Install**.
-5. Wait for the "installed" message, then click **Close**.
+### Option B — Install on your own server (on-premise / Odoo.sh)
 
-> Import Module requires an administrator user. Upload the original zip as it is; do not re-zip it.
+1. **Copy the module.** Unzip the module and put the folder `odoo_allinoneaccessibility` inside your Odoo custom addons folder. The folder must contain `__manifest__.py` directly inside it, not inside another folder:
 
+   ```
+   <your-addons-path>/odoo_allinoneaccessibility/
+       __init__.py
+       __manifest__.py
+       static/
+       views/
+   ```
 
-### **Configure the widget**
+2. **Restart Odoo** so it sees the new module.
+3. **Update the Apps list.** Log in as an administrator, turn on **Developer Mode**, open **Apps**, click **Update Apps List**, then confirm.
+4. **Install.** In **Apps**, remove the default **Apps** filter from the search bar, search for **All in One Accessibility**, and click **Activate** (or **Install**).
 
-1. Open the **All in One Accessibility** app from the main menu, or go to **Settings → General Settings → All in One Accessibility → Configure Widget →**.
-2. Set the widget color, position, icon type, and size.
-3. Click **Save and Sync Widget**.
-4. Open your website homepage; the floating accessibility icon appears in the corner you chose (default: bottom-right).
+> If the module does not appear in the Apps list, check that your custom addons folder is listed under `addons_path` in your `odoo.conf` file.
 
-Settings are synced to Skynet's platform automatically. The widget picks them up on the next page load, with no server restart required.
+Package name: `odoo_allinoneaccessibility`
 
-### **Uninstall**
+Check out our [**Odoo WCAG accessibility widget installation steps**](https://www.skynettechnologies.com/blog/odoo-web-accessibility-widget-installation).
 
-Go to **Apps**, find **All in One Accessibility**, open the **⋮** menu, and click **Uninstall**.
+## Configuration
 
+Configure the widget from the Odoo admin panel.
 
-### **CORS Policy Configuration**
+**Path:** All in One Accessibility (home menu)
 
-To avoid CORS policy issues, ensure the following URLs are allowed in your website. These URLs should be added to your CORS configuration or trusted domains list.
+**Steps:**
+
+1. Log in to the Odoo admin panel.
+2. Navigate to All in One Accessibility (home menu).
+3. Configure options (color, icon type, position, size).
+4. Save your changes.
+
+## Demo
+
+See how the widget performs with improved accessibility features:
+
+[![Free accessibility widget demo video](https://img.youtube.com/vi/VMHx30aUnR4/0.jpg)](https://www.youtube.com/watch?v=VMHx30aUnR4)
+
+## CORS Policy Configuration
+
+To avoid CORS policy issues, ensure the following URLs are allowed on your website. Add them to your CORS configuration or trusted domains list.
 
 | **Domain** | **Description** | **Usage** |
 | --- | --- | --- |
 | https://\*.skynettechnologies.com | Skynet Technologies (Global Domain) | API access and resources |
 | https://\*.skynettechnologies.us | Skynet Technologies (US Domain) | API access and resources |
+| https://skynetaccessibilityscan.com | SkynetAccessibility Scanner | Accessibility scan results and score |
 | https://\*.googleapis.com | Google APIs | Services like Fonts, Translation |
 | https://\*.gstatic.com | Fonts APIs | Custom Fonts |
-| https://vlibras.gov.br | VLibras - Brazilian Sign Language Service | Sign Language |
+| https://vlibras.gov.br | VLibras – Brazilian Sign Language Service | Sign Language |
+| https://ipapi.co | ipapi – IP Geolocation API | Called once during installation to detect an EU location and add the EU-based widget script (endpoint: `/json/`) |
 
-### **Instructions**
+**Instructions**
 
-- Update your server's CORS configuration to include these URLs.
-- Ensure wildcard subdomains (\*) are supported where necessary.
-- Verify the application functionality by testing requests to these domains.
-- If issues persist, consult the documentation for CORS configuration guidance.
+1. Update your server's CORS configuration to include these URLs.
+2. Ensure wildcard subdomains (\*) are supported where necessary.
+3. Verify functionality by testing requests to these domains.
+4. If issues persist, consult the documentation for CORS configuration guidance.
 
----
+## Documentation
 
-### **Documentation**
+- [**Odoo Accessibility module**](https://www.skynettechnologies.com/odoo-accessibility-app)
+- [**How to install the accessibility widget on Odoo**](https://www.skynettechnologies.com/blog/odoo-web-accessibility-widget-installation)
+- [**Free Accessibility Widget Features Guide**](https://www.skynettechnologies.com/sites/default/files/Free-Accessibility-Widget-Features-Guide.pdf)
+- [**Free Widget vs Paid App Comparison**](https://www.skynettechnologies.com/installation-guide/free-vs-paid-accessibility-widget-comparison-video)
 
-- [**Odoo Accessibility Module**](https://www.skynettechnologies.com/odoo-ada-widget)
-- [**Odoo WCAG compliance accessibility - Features Guide**](https://www.skynettechnologies.com/sites/default/files/accessibility-widget-features-list.pdf)
+## Support
 
 **Submit a Support Request**
-Please visit our [**support page**](https://www.skynettechnologies.com/report-accessibility-problem) and fill out the form. Our team will get back to you as soon as possible.
+
+Visit our [**support page**](https://www.skynettechnologies.com/report-accessibility-problem) and fill out the form. Our team will get back to you as soon as possible.
 
 **Send Us an Email**
-Alternatively, you can send an email to our support team: [**hello@skynettechnologies.com**](mailto:hello@skynettechnologies.com)
 
----
+Email our support team: [**hello@skynettechnologies.com**](mailto:hello@skynettechnologies.com)
 
-**Accessibility Paid Add-on Services**
+## Accessibility Paid Add-on Services
 
-**[Odoo manual accessibility audit](https://www.skynettechnologies.com/website-accessibility-audit)**
+[**Manual Accessibility Audit**](https://www.skynettechnologies.com/website-accessibility-audit)
 
-- Enhance inclusivity and user experience by evaluating Odoo website's accessibility by [web accessibility consultant](https://www.skynettechnologies.com/web-accessibility-consultant).
-- WCAG 2.0 / WCAG 2.1 / WCAG 2.2 Level AA conformance testing
-- Automated, semi-automated testing
-- Manual testing
+- Evaluate your website's accessibility with a [web accessibility consultant](https://www.skynettechnologies.com/web-accessibility-consultant).
+- WCAG 2.0 / 2.1 / 2.2 Level AA conformance testing
+- Automated, semi-automated, and manual testing
 - Simple before-after UI/UX recommendations on how to fix the issues
 - Comprehensive audit report
 
-**[Odoo site manual accessibility remediation](https://www.skynettechnologies.com/full-website-accessibility-remediation)**
+[**Manual Accessibility Remediation**](https://www.skynettechnologies.com/full-website-accessibility-remediation)
 
-Enhance Odoo website accessibility and inclusivity with our manual accessibility remediation add-on. This service includes fixing accessibility issues and thorough remediation of website manually. Our experts ensure accessibility with WCAG standards, improve user experience for those with disabilities, and provide a detailed report on the improvements made.
+Our experts manually fix accessibility issues across your website to meet WCAG standards, improve the experience for people with disabilities, and provide a detailed report of the improvements made.
 
-[**PDF/Document Accessibility Remediation**](https://www.skynettechnologies.com/pdf-accessibility-remediation)
+[**VPAT Report / Accessibility Conformance Report (ACR)**](https://www.skynettechnologies.com/vpat-accessibility-conformance-report)
 
-The PDF / Document Remediation provides a list of inaccessible PDFs and remediated PDFs from where you can request PDF remediation service.
+The Voluntary Product Accessibility Template (VPAT), also known as an Accessibility Conformance Report (ACR), starts with an audit and documents the current accessibility of a website, application, or other digital asset.
 
-**[VPAT Report/Accessibility Conformance Report (ACR)](https://www.skynettechnologies.com/vpat-accessibility-conformance-report)**
+## Accessibility Paid Add-ons
 
-The Voluntary Product Accessibility Template (VPAT), also known as an ACR (Accessibility Conformance Report) starts with an audit and provides current details for an accessible website, application, or any other digital assets.
+A faster, cost-effective way to extend accessibility across your website and documents.
 
----
+[**SkynetAccessibility Scanner**](https://www.skynettechnologies.com/accessibility-scanning-and-monitoring)
 
-**Accessibility Odoo Widget Paid Add-ons**
+Automatically scan and monitor your website for WCAG and ADA issues, and track compliance progress quickly.
+
+[**SkynetA11y PDF Remediation**](https://www.skynettechnologies.com/pdf-accessibility-remediation)
+
+AI-powered PDF accessibility remediation - upload PDFs, scan website PDFs, and download remediated files.
+
+[**MS Office File Accessibility Checker**](https://www.skynettechnologies.com/file-accessibility-checker)
+
+Microsoft Office files (Word, Excel, PowerPoint) accessible quickly and cost-effectively.
+
+[**Voice Search**](https://www.skynettechnologies.com/voice-enabled-search)
+
+Let visitors search your website using their voice.
 
 [**White Label Accessibility**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
 
-Remove the Skynet Technologies logo as well as all of the footer links, popups, report a problem link and more for full white label control.
+Remove the Skynet Technologies logo and all footer links, popups, the "report a problem" link, and more for full white-label control.
 
-[**Instant live site translations**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons) **for Odoo sites**
+[**Instant Live Site Translations**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
 
-Translate Odoo site into over 190 languages instantly to enhance accessibility for non-native speakers, individuals with language acquisition difficulties, and those with learning disabilities.
+Translate your website into 160+ languages instantly to enhance accessibility for non-native speakers, individuals with language acquisition difficulties, and those with learning disabilities.
 
-[**Modify Accessibility Menu**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons) **for Odoo websites**
+[**Modify Accessibility Menu**](https://www.skynettechnologies.com/all-in-one-accessibility/addons#accessibility-widget-add-ons)
 
-Build and fine-tune widget with the Modify Menu option. Reorder, remove and restructure the widget buttons to fit users' specific accessibility needs.
+Reorder, remove, and restructure menu buttons to fit users' specific accessibility needs.
 
----
+## Partnership Opportunities
 
-**Odoo Accessibility Partnership Opportunities**
+[**Agency Accessibility Partnership**](https://www.skynettechnologies.com/agency-partners)
 
-[**Odoo accessibility agencies partnership**](https://www.skynettechnologies.com/agency-partners)
+Partner with us as an agency to provide comprehensive ADA, EAA, and WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
 
-Partner with us as an agency to provide comprehensive Odoo ADA, EAA, WCAG accessibility solutions to clients. Get access to exclusive resources, training, and support to implement and manage accessibility features effectively.
+[**Affiliate Partnership**](https://www.skynettechnologies.com/affiliate-partner)
 
-[**Odoo accessibility affiliate partnership**](https://www.skynettechnologies.com/affiliate-partner)
+Earn commissions by promoting our accessibility solutions and help businesses improve their website accessibility.
 
-Sign up for our affiliate program and earn commissions by promoting accessibility plugin. Share our widget with your network and help businesses improve their website accessibility while generating revenue.
-
-For more details, explore [**Odoo accessibility partnership opportunities**](https://www.skynettechnologies.com/partner-program)
-
----
+For more details, explore [**accessibility partnership opportunities**](https://www.skynettechnologies.com/partner-program).
 
 ## Screenshots
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-1-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-1-free.jpg?v=3)
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-2-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-2-free.jpg?v=3)
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-3-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-3-free.jpg?v=3)
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-4-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-4-free.jpg?v=3)
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-5-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-5-free.jpg?v=3)
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-6-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-6-free.jpg?v=3)
 
-![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-7-free.jpg?v=4)
+![App Screenshot](https://www.skynettechnologies.com/sites/default/files/screenshot-7-free.jpg?v=3)
 
-## Video
+## Credits
 
-[![All in One Accessibility](https://img.youtube.com/vi/I-DjgZyleeI/0.jpg)](https://www.youtube.com/watch?v=I-DjgZyleeI)
+This module is developed and maintained by [website accessibility remediation company](https://www.skynettechnologies.com/) – Skynet Technologies USA LLC.
 
-**Credits**
-This module is developed and maintained by [website accessibility remediation company](https://www.skynettechnologies.com/) - Skynet Technologies USA LLC
-
-### **Current Maintainers**
+## Current Maintainers
 
 - [**Skynet Technologies USA LLC**](https://github.com/skynettechnologies)
+
+---
+
+_README Version: 26.10.27_
